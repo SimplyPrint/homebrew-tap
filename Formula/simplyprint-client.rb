@@ -1,18 +1,18 @@
 class SimplyprintClient < Formula
   desc "SimplyPrint Client"
   homepage "https://simplyprint.io"
-  version "1.0.0-rc.27"
+  version "1.0.0-rc.28"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://download.simplyprint.io/client/ota/production/targets/stable/simplyprint-client/app/simplyprint-client-1.0.0-rc.27-macos-arm64.tar.gz"
-      sha256 "9632bcaac8c5b24895b1e201589d58ea697e396e283bfa138df6b8b6536c94bf"
+      url "https://download.simplyprint.io/client/ota/production/targets/stable/simplyprint-client/app/simplyprint-client-1.0.0-rc.28-macos-arm64.tar.gz"
+      sha256 "22ff34f179885cfdd9b37a0695e43cab25c207192e203b78b9bdb209a40263dc"
     end
 
     on_intel do
-      url "https://download.simplyprint.io/client/ota/production/targets/stable/simplyprint-client/app/simplyprint-client-1.0.0-rc.27-macos-x86_64.tar.gz"
-      sha256 "e24fbc1fbc527783438b71889215d3cfc5f4d2e08c334483387b69550f5f57c3"
+      url "https://download.simplyprint.io/client/ota/production/targets/stable/simplyprint-client/app/simplyprint-client-1.0.0-rc.28-macos-x86_64.tar.gz"
+      sha256 "bb50dcd25a40a76ba033bd054273f3976098fd07f9afd09d4ed26219f7761b63"
     end
   end
 
